@@ -1,13 +1,13 @@
 {
 	"name": "@travelnetsolutions/ngx-intl-tel-input",
-	"version": "3.5.0",
+	"version": "3.5.1",
 	"peerDependencies": {
 		"@angular/common": "12.x - 14.x",
 		"@angular/core": "12.x - 14.x",
 		"@angular/forms": "12.x - 14.x",
 		"google-libphonenumber": "^3.2.34",
 		"intl-tel-input": "^22",
-		"@ng-bootstrap/ng-bootstrap": "^12"
+		"@ng-bootstrap/ng-bootstrap": "^12 || ^13"
 	},
 	"repository": {
 		"type": "git",
